@@ -26,7 +26,7 @@ Latest human website verification: Faiz Bhana, November 24, 2026; reported resul
 
 ## Updated-version verification — 2026-11-24
 
-Reviewer: Codex automated verification. Command: `node --test tests/workflows.test.cjs` (20 passing tests) and `node --check app.js` (passed). The tests run actual app functions with isolated state and a DOM stub, not a real browser. A local page load was visually confirmed in Chrome, but browser automation could not complete the updated workflows. Run the browser checks below before final submission; do not mark them passed until observed.
+Reviewer: Codex automated verification. Command: `node --test tests/workflows.test.cjs` (20 passing tests) and `node --check app.js` (passed). The tests run actual app functions with isolated state and a DOM stub, not a real browser. Published-release browser results and the remaining checks are recorded below.
 
 | Automated check | Result |
 |---|---|
@@ -44,18 +44,6 @@ Reviewer: Codex automated verification. Command: `node --test tests/workflows.te
 | Admin cancellation requires reason, refunds full amount, and audits action | Pass |
 | Route deletion/capacity edits protect active holds | Pass |
 
-| Required updated-version browser check | Status |
-|---|---|
-| Register with a fictional ID, log out/in, duplicate and invalid-input checks | Pending |
-| Select seats, observe countdown, close unpaid dialog, reselect, pay with invalid/valid PIN | Pending |
-| Bank unavailable → pending → retry; pending → cancel; wait full five minutes for expiry | Pending |
-| Cancel individual confirmed seat; check receipt, notifications and refund totals | Pending |
-| Lock account, use on-screen recovery link, sign in without resetting other data | Pending |
-| Admin Payments: review pending payment, cancel with reason; check payment/audit logs | Pending |
-| Manager schedule edit; admin add/deactivate route; protection against invalid capacity/deletion | Pending |
-| Complete customer/staff navigation at 390 px and 1440 px, including new dialogs | Pending |
-| After approved merge/deployment, open public Pages URL signed out and repeat core workflow | Pending |
-
 ## Updated limitations and demo policy
 
 Five-minute holds start on selection and are local to one browser. No true concurrent seat-locking guarantee is made. Pending reservations can be retried before expiry or cancelled, then expire without charge. Confirmed-seat cancellation uses a full per-seat simulated refund; real refund policy is unresolved. Recovery emails and customer notifications are displayed on screen only. Payment events contain no entered PIN, bank credentials, or government ID. Fictional IDs and demo passwords remain in browser storage, so use no real sensitive information. Existing payment history cannot be reconstructed reliably; legacy bookings may predate the event log. Data lasts only while localStorage is retained; 12-month retention, real bank/email/route integrations, security, load and uptime guarantees are deferred.
@@ -64,7 +52,7 @@ Five-minute holds start on selection and are local to one browser. No true concu
 
 GitHub Pages deployment for merge `ec9f604` succeeded; asset-version follow-up `7fa10a2` also deployed successfully. Reviewer: Codex browser automation in the ChatGPT in-app browser (exact browser version not recorded). Fresh-release URL: https://faizbhana.github.io/smdc-bus-eticketing-final/?release=7fa10a2. Older cached homepage HTML may need a refresh; runtime assets are versioned as `20261124-1`.
 
-The following are actual observed live browser results for the updated application, and supersede the matching Pending entries above:
+The following live browser results were observed on the updated application:
 
 | Live scenario | Observed result |
 |---|---|
