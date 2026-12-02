@@ -87,6 +87,6 @@ Recording is still required from the group:
 - Instructor/TA access verification: **Pending real access check.**
 - Confirmed Faiz Bhana contribution: used the supplied VS Code AI prompts, checked the website, identified the old README link, and coordinated repository/publication work. Codex-assisted fixes are disclosed in the AI development log.
 - Liam Gordy: actual implementation/testing contribution and spoken section still to be supplied by the group.
-- Luke Jackson: actual implementation/testing contribution and spoken section still to be supplied by the group.
+- Luke Jackson: Tested staff form validation, customer access to staff tools, text input handling, logout, seat holds, cancellations, and long names on the published site. Seven checks passed, confirming that customer names are capped at 70 characters, and that cancellations correctly lower the dashboard revenue total.
 
 `DEMO_SCRIPT.md` proposes a three-member walkthrough; proposed assignments are not a record of work already performed. Every member must speak and explain a feature, code contribution, test, or design decision. Only one member submits the final Word document.
