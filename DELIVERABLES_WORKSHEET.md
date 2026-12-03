@@ -83,7 +83,7 @@ Simulation policies:
 ## 7. Team walkthrough recording
 
 Recording is still required from the group:
-- MS Teams recording URL: **Pending group recording.**
+- MS Teams recording URL: [**Pending group recording.**](https://teams.microsoft.com/l/meetingrecap?driveId=b%21Vz8QoYpzK0Gxb1V6emFePuhAO_96uRBCljgOeqs5LCw7YS3VYk-1Q7Ckpv3pt6uv&driveItemId=013CGMXQURCGXQOSONHZF23YRFYQUGDINH&sitePath=https%3A%2F%2Fusfedu-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Ffbhana_usf_edu%2FIQCREa8HSc0-S63iJcQoYaGnASOdmKNiwiTWcVqz79tiS4c&fileUrl=https%3A%2F%2Fusfedu-my.sharepoint.com%2Fpersonal%2Ffbhana_usf_edu%2FDocuments%2FRecordings%2FLlamada+con+Liam+y+1+m%C3%A1s-20261202_193739-Grabaci%C3%B3n+de+la+reuni%C3%B3n.mp4%3Fweb%3D1&threadId=19%3A7ac31280236a46caad191ba356b288b3%40thread.v2&organizerId=085f98f0-341b-42a9-adbf-332d2f55d8d3&tenantId=741bf7de-e2e5-46df-8d67-82607df9deaa&callId=8ba0c1d3-79ca-408f-aac4-16e1af38f806&threadType=GroupChat&meetingType=Adhoc&subType=RecapSharingLink_RecapCore&recapType=RecordingAndTranscript)
 - Instructor/TA access verification: **Pending real access check.**
 - Confirmed Faiz Bhana contribution: used the supplied VS Code AI prompts, checked the website, identified the old README link, and coordinated repository/publication work. Codex-assisted fixes are disclosed in the AI development log.
 - Liam Gordy: actual implementation/testing contribution and spoken section still to be supplied by the group.
